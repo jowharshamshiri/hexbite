@@ -24,5 +24,5 @@ decodes to no bytes.
   (`hex-unhex`), and that text has two digits for each byte (`hex-length`). With the contracts, a
   payload of at most 65536 bytes that `encode` writes, `decode` reads back unchanged.
 
-Every proof was checked by the Rattle research toolchain of SDK 0.1.0, under the trust assumptions
+Every proof was checked by the Rattle research toolchain of SDK 0.2.50, under the trust assumptions
 of that SDK's proof report. This is not a production-safety guarantee.
