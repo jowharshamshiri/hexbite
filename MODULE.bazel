@@ -3,9 +3,9 @@
 
 module(name = "can.hexbite")
 
-bazel_dep(name = "rattle", version = "0.2.50")
+bazel_dep(name = "rattle", version = "0.3.58")
 local_path_override(
     module_name = "rattle",
-    path = ".rack/sdk/rattle",
+    path = ".rack/toolchain/rattle",
 )
-# rack-generated sha256:cbb7bf98e1db77f0a0ec03e12b88befb8cb03fc6e085a538acea12e87ad9b3cb
+# rack-generated sha256:7baf7ade0e8a69d911087de30c2ff735e86daf99bdfccbf7b508ebd79ddd8388
