@@ -23,6 +23,8 @@ decodes to no bytes.
 - `lemmas/Roundtrip.antt`: decoding what `hex` wrote for a list of bytes gives back those bytes
   (`hex-unhex`), and that text has two digits for each byte (`hex-length`). With the contracts, a
   payload of at most 65536 bytes that `encode` writes, `decode` reads back unchanged.
+- Every function does nothing beside giving its result but allocate (`specs/Allows.antt`), so a crate
+  that proves such a limit of itself can call them.
 
 Every proof was checked by the Rattle toolchain 0.3.58, under the trust assumptions
 of that toolchain's proof report. This is not a production-safety guarantee.

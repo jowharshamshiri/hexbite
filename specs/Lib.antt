@@ -8,3 +8,6 @@ pub from Rattle.hexbite.specs.Hex use
 
 -- What the model gives: decoding what `hex` wrote gives back the bytes.
 pub mod Lemmas
+
+-- What the functions may do beside giving their results.
+pub mod Allows
