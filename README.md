@@ -2,6 +2,12 @@
 
 Hexadecimal text for bytes, written in Rattle.
 
+Add it to a [rack](https://rattlerack.com) project:
+
+```sh
+rack add hexbite
+```
+
 ```rattle
 pub fn encode(bytes: &[u8]) -> Result<String, HexError>
 pub fn decode(text: &str) -> Result<Vec<u8>, HexError>
