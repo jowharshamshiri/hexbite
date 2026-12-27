@@ -6,7 +6,7 @@
 //! model of `specs/Lib.antt`, and `lemmas/` proves that decoding what `encode` wrote gives back the
 //! same bytes.
 
-#![targets("x86_64-linux")]
+#![targets("x86_64-linux", "aarch64-macos")]
 
 /// The most bytes that `encode` writes or `decode` returns.
 pub const MAX_BYTES: usize = 65536;
